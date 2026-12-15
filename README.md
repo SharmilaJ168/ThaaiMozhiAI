@@ -89,9 +89,7 @@ Open the local URL displayed in your terminal, usually:
 http://localhost:5173
 ```
 
-### 5. Backend Setup
 
-Backend implementation and integration are in progress.
 
 ## 🚀 Future Enhancements
 - MongoDB database integration.
